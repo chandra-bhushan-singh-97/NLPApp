@@ -1,0 +1,1 @@
+Website for API to test : https://nlpcloud.com/home/playground/ner , https://komprehend.io/
