@@ -12,24 +12,91 @@ img.save('resources/logo_resized.png')
 
 from tkinter import *
 
+# class NLPApp:
+#     def __init__(self):
+        
+#         #create db object
+#         self.dbo = Database()
+#         self.apio = API()
+        
+#         # Clean up any blank entries when app starts
+#         self.dbo.clean_blank_entries()
+        
+#         # self.root = Tk()
+#         # self.root.title('NLPApp')
+#         # self.root.iconbitmap('resources/favicon.ico')
+#         # self.root.geometry('350x600')
+#         # self.root.configure(bg='#1F2937')  # replaces '#34495E'
+#         # # self.root.configure(bg='#34495E')
+#         # self.login_gui()
+#         # self.root.mainloop()
+
+#         self.root = Tk()
+#         self.root.title('NLPApp')
+#         # self.root.iconbitmap('resources/favicon.ico')  # Disabled for macOS
+#         self.root.geometry('350x600')
+#         self.root.configure(bg='#1F2937')
+
+#         self.login_gui()
+#         self.root.mainloop()
+
+
+
+# class NLPApp:
+#     def __init__(self):
+
+#         print("1. Starting NLPApp")
+
+#         self.dbo = Database()
+#         print("2. Database initialized")
+
+#         # Temporarily skip API initialization
+#         # self.apio = API()
+
+#         # Temporarily skip database cleanup
+#         # self.dbo.clean_blank_entries()
+
+#         self.root = Tk()
+#         self.root.title('NLPApp')
+#         self.root.geometry('350x600')
+#         self.root.configure(bg='#1F2937')
+
+#         print("3. Tkinter window created")
+
+#         self.login_gui()
+#         print("4. Login GUI created")
+
+#         self.root.mainloop()
+
+
+
 class NLPApp:
     def __init__(self):
-        
-        #create db object
+
+        print("1. Starting NLPApp")
+
         self.dbo = Database()
+        print("2. Database initialized")
+
+        # Initialize NLP API
         self.apio = API()
-        
-        # Clean up any blank entries when app starts
+        print("3. NLP API initialized")
+
         self.dbo.clean_blank_entries()
-        
+
         self.root = Tk()
         self.root.title('NLPApp')
-        self.root.iconbitmap('resources/favicon.ico')
         self.root.geometry('350x600')
-        self.root.configure(bg='#1F2937')  # replaces '#34495E'
-        # self.root.configure(bg='#34495E')
+        self.root.configure(bg='#1F2937')
+
+        print("4. Tkinter window created")
+
         self.login_gui()
+        print("5. Login GUI created")
+
         self.root.mainloop()
+
+
 
     def login_gui(self):
         self.clear()
